@@ -1,0 +1,1 @@
+# efe_2026_guz_proje_odevi
